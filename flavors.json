@@ -1,0 +1,440 @@
+{
+ "updated": "2026-12-27",
+ "shop": "The Loaded Tea Shop",
+ "flavors": [
+  {
+   "name": "Sugar Plum",
+   "notes": "plum, grape, mixed berry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Cotton Candy",
+   "notes": "cotton candy",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Caramel Apple",
+   "notes": "green apple, caramel",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Chillin' Cherry",
+   "notes": "cherry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Sour Blue Razz",
+   "notes": "sour blue raspberry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Southern Strawberry Kiss",
+   "notes": "strawberry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Green Apple Slime",
+   "notes": "sour green apple",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Strawberry Lemonade",
+   "notes": "strawberry, lemonade",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Creamsicle",
+   "notes": "orange, vanilla cream",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Bahama Mama",
+   "notes": "cherry limeade, pineapple",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Fruit Ribbon (Fruit Rollup)",
+   "notes": "grape, strawberry, rainbow candy",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Pink Power",
+   "notes": "strawberry kiwi, strawberry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Cherry Bomb",
+   "notes": "cherry, rainbow candy",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Gummie Bear",
+   "notes": "strawberry, watermelon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Electric Lemonade",
+   "notes": "sour blue, lemonade",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Flower Power",
+   "notes": "citrus hibiscus, pear",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Cindy",
+   "notes": "mango, strawberry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Orchard Candy (Fun Dip)",
+   "notes": "sour blue, green apple",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Bob Marley",
+   "notes": "sour blue, watermelon, rainbow candy",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Freedom Fuel",
+   "notes": "sour blue, strawberry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Hawaiian Tropics",
+   "notes": "pina colada, sour blue",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Watermelon Krawl",
+   "notes": "watermelon, green apple",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Candy Crush",
+   "notes": "strawberry, watermelon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Sassy Sissy",
+   "notes": "cucumber, strawberry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Paradise Mango",
+   "notes": "cucumber, peach, mango",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Love Potion (Malefiftycent)",
+   "notes": "sour blue, rainbow candy, strawberry",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Lollipop",
+   "notes": "rainbow candy",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Coley Roley",
+   "notes": "green apple, cinnamon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Nat Nat",
+   "notes": "citrus hibiscus, cucumber",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Hello Sunshine",
+   "notes": "pineapple, peach",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Lexi",
+   "notes": "rainbow candy, sour blue, watermelon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Cupid Shuffle",
+   "notes": "strawberry, watermelon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Watermelon Sugar",
+   "notes": "watermelon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Miami Vice",
+   "notes": "strawberry, pina colada",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Frog Spit",
+   "notes": "pineapple, sour blue",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Marky Sharky",
+   "notes": "strawberry kiwi, watermelon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Cinna Burst",
+   "notes": "cherry, cinnamon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Pear Fusion",
+   "notes": "prickly pear, green apple",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Mermaid",
+   "notes": "sour blue, pineapple",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Rage Pop",
+   "notes": "grape, sour blue",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Lex Hex",
+   "notes": "sour blue, watermelon",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Tootsie",
+   "notes": "strawberry, sour blue",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Happy Camper",
+   "notes": "strawberry, pineapple",
+   "cf": false,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "20 Flavor Mystery Bundle",
+   "notes": "mystery mix of 20 flavors",
+   "cf": false,
+   "price": 60,
+   "packs": 20
+  },
+  {
+   "name": "Creamsicle (Caffeine-Free)",
+   "notes": "orange, vanilla cream",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Chillin' Cherry (Caffeine-Free)",
+   "notes": "cherry",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Sour Blue Razz (Caffeine-Free)",
+   "notes": "sour blue raspberry",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Southern Strawberry Kiss (Caffeine-Free)",
+   "notes": "strawberry",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Green Apple Slime (Caffeine-Free)",
+   "notes": "sour green apple",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Hello Sunshine (Caffeine-Free)",
+   "notes": "pineapple, peach",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Frog Spit (Caffeine-Free)",
+   "notes": "pineapple, sour blue",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Mermaid (Caffeine-Free)",
+   "notes": "sour blue, pineapple",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Cindy (Caffeine-Free)",
+   "notes": "mango, strawberry",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Candy Crush (Caffeine-Free)",
+   "notes": "strawberry, watermelon",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Happy Camper (Caffeine-Free)",
+   "notes": "strawberry, pineapple",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Pear Fusion (Caffeine-Free)",
+   "notes": "prickly pear, green apple",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Pumba (Caffeine-Free)",
+   "notes": "strawberry, pina colada",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Gummie Bear (Caffeine-Free)",
+   "notes": "strawberry, watermelon",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Lex Hex (Caffeine-Free)",
+   "notes": "sour blue, watermelon",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Fruit Rollup (Caffeine-Free)",
+   "notes": "grape, strawberry, rainbow candy",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "Cupid Shuffle (Caffeine-Free)",
+   "notes": "strawberry, watermelon",
+   "cf": true,
+   "price": 4,
+   "packs": 1
+  },
+  {
+   "name": "20 Flavor Bundle (Caffeine-Free)",
+   "notes": "mystery mix of 20 flavors",
+   "cf": true,
+   "price": 60,
+   "packs": 20
+  }
+ ]
+}
