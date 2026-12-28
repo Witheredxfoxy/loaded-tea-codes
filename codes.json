@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "codes": [
   {
    "code": "AMANDALT20",
@@ -13,12 +13,67 @@
    "url": "https://kajunloadedtea.com"
   },
   {
+   "code": "EXTRA10",
+   "shop": "Kajun Loaded Tea",
+   "off": "50%",
+   "source": "DontPayFull",
+   "seen": "2026-12-24",
+   "evidence": "worked",
+   "note": "",
+   "expires": "",
+   "url": "https://kajunloadedtea.com"
+  },
+  {
+   "code": "HALAAA",
+   "shop": "Kajun Loaded Tea",
+   "off": "50%",
+   "source": "DontPayFull",
+   "seen": "2026-12-26",
+   "evidence": "worked",
+   "note": "Any order",
+   "expires": "",
+   "url": "https://kajunloadedtea.com"
+  },
+  {
    "code": "JOSIELITTLE",
    "shop": "Kajun Loaded Tea",
    "off": "5%",
    "source": "HotDeals",
    "seen": "2026-10-26",
    "evidence": "listed",
+   "note": "",
+   "expires": "",
+   "url": "https://kajunloadedtea.com"
+  },
+  {
+   "code": "KAJUN20",
+   "shop": "Kajun Loaded Tea",
+   "off": "50%",
+   "source": "DontPayFull",
+   "seen": "2026-12-24",
+   "evidence": "worked",
+   "note": "One checkout test took off $6.76",
+   "expires": "",
+   "url": "https://kajunloadedtea.com"
+  },
+  {
+   "code": "NOHA",
+   "shop": "Kajun Loaded Tea",
+   "off": "50%",
+   "source": "DontPayFull",
+   "seen": "2026-12-26",
+   "evidence": "listed",
+   "note": "Storewide",
+   "expires": "",
+   "url": "https://kajunloadedtea.com"
+  },
+  {
+   "code": "NOURA",
+   "shop": "Kajun Loaded Tea",
+   "off": "50%",
+   "source": "DontPayFull",
+   "seen": "2026-12-24",
+   "evidence": "worked",
    "note": "",
    "expires": "",
    "url": "https://kajunloadedtea.com"
