@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "codes": [
   {
    "code": "AMANDALT20",
@@ -501,7 +501,7 @@
    "shop": "The Loaded Tea Shop",
    "off": "15%",
    "source": "SimplyDiscountCode",
-   "seen": "2026-12-27",
+   "seen": "2026-12-31",
    "evidence": "worked",
    "note": "Page headline says 20%, but its checkout example shows 15%",
    "expires": "",
